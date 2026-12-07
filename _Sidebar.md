@@ -22,7 +22,7 @@
 
 [Primitive Storage](https://github.com/AstralyaStudios/KindlingAge/wiki/Primitive-Storage)
 
-### **Core Mechanics**
+### **Technical**
 
 [Advancements](https://github.com/AstralyaStudios/KindlingAge/wiki/Advancements)
 
