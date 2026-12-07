@@ -75,13 +75,6 @@ Drying Racks do not require fuel, sunlight, heat, or specific weather conditions
 
 Soaked Hide must first be obtained by washing Rotten Flesh in a Clay Pot.
 
-### Version Differences
-
-* **1.21.1:** Raw meat and fish eligibility is determined through shared item tags, allowing additional ingredients to be introduced through datapacks.
-* **1.20.1:** Drying recipes explicitly specify eligible vanilla meats and fish.
-
----
-
 ### Related Mechanics
 
 * **[Crafting Materials](Crafting-Materials)** — Obtaining Wild Seeds and Soaked Hide.
