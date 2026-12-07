@@ -21,3 +21,11 @@
 [Fishing & Preservation](https://github.com/AstralyaStudios/KindlingAge/wiki/Fishing-and-Preservation)
 
 [Primitive Storage](https://github.com/AstralyaStudios/KindlingAge/wiki/Primitive-Storage)
+
+### **Core Mechanics**
+
+[Advancements](https://github.com/AstralyaStudios/KindlingAge/wiki/Advancements)
+
+[Configuration](https://github.com/AstralyaStudios/KindlingAge/wiki/Configuration)
+
+[Compatibility](https://github.com/AstralyaStudios/KindlingAge/wiki/Compatibility)
