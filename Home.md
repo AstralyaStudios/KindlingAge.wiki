@@ -2,7 +2,7 @@
 
 ***
 
-**Supported Version**: `1.2`
+**Supported Version**: `2.0.0`
 
 This wiki should serve as a place where you can find all the information on the Kindling Age mod. We will try to keep the wiki updated with each new release. If you have any additional questions or notice that something is missing from the wiki, please reach out to us on our Discord server.
 
