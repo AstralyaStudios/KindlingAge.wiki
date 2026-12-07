@@ -74,20 +74,6 @@ Probability values range from 0.0 (0%) to 1.0 (100%).
 
 ---
 
-## Version Differences
-
-Some configuration options use different names between Minecraft versions.
-
-| Minecraft 1.21.1 | Minecraft 1.20.1 |
-| :--- | :--- |
-| `tools.huntingSpearSmallGameDamageMultiplier` | `tools.smallGameDamageMultiplier` |
-| `tools.huntingSpearSmallGameDamageBonus` | `tools.smallGameDamageBonus` |
-| `blocks.fishTrapCatchInterval` | `blocks.catchInterval` |
-
-These options serve the same purpose and share the same default values.
-
----
-
 ### Related Mechanics
 
 * **[Tools and Gathering](Tools-and-Gathering)**
