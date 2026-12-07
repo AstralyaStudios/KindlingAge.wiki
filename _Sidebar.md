@@ -6,7 +6,7 @@
 
 ### **Resources**
 
-[Resources](https://github.com/AstralyaStudios/KindlingAge/wiki/Additional-Resources)
+[Crafting Materials](https://github.com/AstralyaStudios/KindlingAge/wiki/Crafting-Materials)
 
 [Food](https://github.com/AstralyaStudios/KindlingAge/wiki/Food)
 
@@ -15,3 +15,7 @@
 [Tools & Gathering](https://github.com/AstralyaStudios/KindlingAge/wiki/Tools-and-Gathering)
 
 [Campcraft](https://github.com/AstralyaStudios/KindlingAge/wiki/Campcraft)
+
+[Pottery](https://github.com/AstralyaStudios/KindlingAge/wiki/Pottery)
+
+[Fishing & Preservation](https://github.com/AstralyaStudios/KindlingAge/wiki/Pottery)
