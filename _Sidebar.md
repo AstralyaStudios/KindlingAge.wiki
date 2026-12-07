@@ -8,4 +8,6 @@
 
 [Resources](https://github.com/AstralyaStudios/KindlingAge/wiki/Additional-Resources)
 
+[Food](https://github.com/AstralyaStudios/KindlingAge/wiki/Food)
+
 ### **Core Mechanics**
