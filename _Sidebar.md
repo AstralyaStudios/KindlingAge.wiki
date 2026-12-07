@@ -18,4 +18,6 @@
 
 [Pottery](https://github.com/AstralyaStudios/KindlingAge/wiki/Pottery)
 
-[Fishing & Preservation](https://github.com/AstralyaStudios/KindlingAge/wiki/Pottery)
+[Fishing & Preservation](https://github.com/AstralyaStudios/KindlingAge/wiki/Fishing-and-Preservation)
+
+[Primitive Storage](https://github.com/AstralyaStudios/KindlingAge/wiki/Primitive-Storage)
